@@ -2,7 +2,7 @@
 
 ![Jimmy, a fluffy white goldendoodle, on a cartoon beach at sunset](public/share.jpg)
 
-The website of Jimmy, a goldendoodle with 12 names. He wrote the words himself. Mostly.
+The website of Jimmy, a goldendoodle with 13 names. He wrote the words himself. Mostly.
 
 ## Things to try
 
