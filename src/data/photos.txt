@@ -1,0 +1,82 @@
+# One photo per line: file | what it shows (for blind visitors) | what Jimmy says
+# The first word of the file name is its group. Run "npm run photos" after adding one.
+# Optional 4th part: another group it belongs to (xmas), and which part of a wide photo the film strip shows (27% from the left)
+xmas-01 | Jimmy in a tartan bandana by a Christmas tree, with an elf toy | Santa brought me a friend. He keeps asking for a sock.
+xmas-04 | Jimmy’s reflection in a mirror that says Happy Pawlidays | Happy Pawlidays. The handsome one is me.
+xmas-02 | Jimmy in a tartan bandana on a long sofa beside a Christmas tree | They bought a big couch. I filled it. | 27%
+xmas-03 | Jimmy on a checked blanket next to a sparkling Christmas tree | I’m guarding the tree. From squirrels.
+beach-12 | Jimmy on a pebble beach behind the word JIMMY, written in the sand | In case anyone asks whose beach it is.
+beach-14 | Jimmy on rocks by the water, glowing in the sunset | The sun and I both glow.
+beach-02 | Jimmy with his nose in the air against a deep blue sky | I smell a dog park. That way.
+beach-09 | Jimmy standing on a sandy beach with a huge rock behind him | Big rock. Bigger dog.
+beach-19 | Jimmy on a blanket on the sand, next to a small campfire | Fire, blanket, stars soon. I’m staying.
+beach-11 | Jimmy at the edge of the waves with his tongue out | I let the wave win.
+beach-16 | Jimmy standing in shallow blue water near a tennis ball | The ball went in. So I went in.
+beach-10 | Jimmy on a green slope above crashing waves | Windy up here. My ears love it.
+beach-15 | Jimmy on a pebble beach under a pink evening sky | One more walk. Then one more.
+beach-06 | Jimmy’s smiling face from the side, with the sea behind | My good side. The other one is also good.
+beach-08 | Jimmy sitting on a wide, empty beach | This beach needed one dog. Done.
+beach-04 | Jimmy on a path above a rocky shore | The sea is loud. So am I.
+beach-03 | Jimmy sitting by a fence with the sea behind him | I was told to sit. I chose to.
+outdoors-07 | Jimmy sitting up in a blue hammock | My hammock. You may push.
+outdoors-10 | Jimmy in black boots on a mossy forest floor | Boots on. Hair also on.
+outdoors-16 | Jimmy in a bandana with a snowy mountain behind him | Thinking about zoomies, deeply.
+outdoors-21 | Jimmy’s face peeking over the edge of a hammock | You can’t see me.
+outdoors-14 | Jimmy in a river with an orange ball in his mouth | River: none. Me: one ball.
+outdoors-09 | Jimmy sprawled sideways in a folding camp chair | I do most of the camping from here.
+outdoors-17 | Jimmy in a blue sweater, standing in a tree | Nobody said dogs can’t do trees.
+outdoors-20 | Jimmy with his mouth wide open by a lake at sunset | I sang to the lake. It liked it.
+outdoors-18 | Jimmy trotting down wide steps with his tongue out | Somebody said “dog park.”
+outdoors-02 | Jimmy on a wooden walkway through tall trees | They built this path for me.
+outdoors-01 | Jimmy in black boots on ground covered in pink petals | Pink floor. Black boots. Perfect.
+outdoors-11 | Jimmy in front of an enormous old tree | I checked this tree. It’s a good one.
+outdoors-19 | Jimmy sitting on a raised camp bed | One bed. Mine. Lovely.
+outdoors-15 | Jimmy on a boulder with forest and mountains behind | I climbed this. Mostly.
+outdoors-04 | Jimmy on a forest path in evening light | Are we nearly there? No? Good.
+trips-09 | Jimmy grinning in front of bright purple flowers | They said smile. I already was.
+trips-05 | Jimmy in the car, wearing a green bow tie | Overdressed for the car. Correct.
+trips-03 | Jimmy on a lawn in front of a grand building with lights on it | They turned the lights on for me.
+trips-01 | Jimmy on the back seat of a car with his tongue out | Back seat. Front seat opinions.
+trips-04 | Jimmy next to a bank of yellow flowers | I’m the white one.
+trips-07 | Jimmy sitting on the hood of a car | I drive now.
+trips-06 | Jimmy on a wet street with yellow autumn trees | Crunchy leaves. Five stars.
+trips-08 | Jimmy in a red bandana beside white flowers | They copied my hair.
+snow-05 | Jimmy in a hoodie and yellow boots on a snowy night | Yellow boots, so you don’t lose me.
+snow-08 | Jimmy in a red coat, sitting in the snow | Red coat season.
+snow-02 | Jimmy looking up with snow on his nose | There’s snow on my nose. Leave it.
+snow-10 | Jimmy up to his belly in deep snow | My legs were here a minute ago.
+snow-07 | Jimmy leading the way on a snowy forest track | I’ll go first.
+snow-01 | Jimmy bowing in fresh snow, ready to play | First I bow. Then I zoom.
+snow-04 | Jimmy in a black cape, watching the snow fall | I’m counting them. Please hold.
+snow-03 | Jimmy in a gray sweater and black boots on a snowy slope | New sweater. New me.
+sleepy-04 | Jimmy curled up in a pink fluffy bed with one paw in the air | This is how you use a bed.
+sleepy-10 | Jimmy peeking out from under leafy bed covers | There’s no dog under here.
+sleepy-07 | Jimmy’s sleepy face, very close up | Monday.
+sleepy-12 | Jimmy flat out on a sofa beside a Christmas tree | Waiting for Santa. Eyes half open. | xmas
+sleepy-01 | Jimmy asleep in a pink armchair in soft light | The chair and I are very close.
+sleepy-11 | Jimmy resting his chin on a big pillow | This was your pillow.
+sleepy-05 | Jimmy peeking over a blanket in the dark | Five more minutes.
+dressed-03 | Jimmy dressed as a ghost in a mossy forest | Boo. It’s me. Please don’t run.
+dressed-14 | Jimmy in round glasses and a black tie | Your results are in. More walks.
+dressed-01 | Jimmy in shiny goggles, walking toward the camera | Ready to land the plane.
+dressed-20 | Jimmy in a green tie on an office chair | This meeting could have been a walk.
+dressed-10 | Jimmy in a party hat and a birthday bib | Birthday boy. Where’s the party?
+dressed-04 | Jimmy in antlers and a Christmas cape on a pink chair | It’s a cape. Don’t argue. | xmas
+dressed-19 | Jimmy on a sofa in dark sunglasses | No photos, please. Fine, one.
+dressed-05 | Jimmy with a big striped bow on his head by a Christmas tree | I’m the present. | xmas
+dressed-13 | Jimmy in orange glasses that say Boo | Boo. Did it work?
+dressed-18 | Jimmy on a bed in a pink birthday headband | I can’t read. What does it say?
+dressed-06 | Jimmy in antlers and a red sweater on a bed | The antlers were not my idea. | xmas
+dressed-07 | Jimmy in a small red Santa hat by a Christmas tree | Santa’s fluffiest helper. | xmas
+dressed-08 | Jimmy in antlers and a red sweater, looking up | I’ve been good. Mostly. | xmas
+home-01 | Jimmy with one paw out, next to a soft soccer ball | I’m the whole team.
+home-07 | Jimmy sitting behind a toy monkey with long arms | My monkey. We don’t discuss it.
+home-05 | Jimmy staring over a table at a blue ball | That’s my ball. Slide it over.
+home-04 | Jimmy waiting in a tiled dog shower | I was told there’d be a beach.
+home-08 | Jimmy on a bed with a toy duck | Me and the duck. Big plans.
+duo-06 | Severus and Jimmy side by side in matching blue dresses | We don’t talk about the dresses.
+duo-01 | Jimmy on the grass with Severus in a fluffy bed | He got the bed. I got the grass. It’s fine.
+duo-03 | Severus and Jimmy in red sweaters and antlers by a Christmas tree | Matching sweaters. Mine’s better. | xmas
+duo-08 | Severus and Jimmy in warm sweaters among Christmas lights | We came for the lights. We are the lights. | xmas
+duo-07 | Severus and Jimmy sitting side by side, looking up | Two good boys. One ball. Think carefully.
+solo-02 | Severus, a golden doodle, smiling with his tongue out | My buddy Severus.

@@ -1,0 +1,22 @@
+{
+  "name": "jimmy-doodle.com",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "photos": "node tools/photos.mjs",
+    "check": "node tools/check.mjs",
+    "build": "node tools/check.mjs && astro build && node tools/check.mjs dist",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^6.0.0",
+    "@fontsource/shrikhand": "^6.0.0",
+    "astro": "^7.5.4",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
