@@ -21,9 +21,10 @@ const cover = await getImage({ src: book, width: 676, format: 'webp', quality: 8
 const sevOld = await getImage({ src: severus.img, width: 560, format: 'webp', quality: 76 }), bedOld = await getImage({ src: night, width: 800, format: 'webp', quality: 74 });
 const groups = Object.entries(GROUPS).filter(([g]) => photos.some(p => p.group === g));
 
-const slice = 360 / names.length, tint = ['#f6a04d', '#ffdcab', '#733152', '#ee8a68'];
+const slice = 360 / names.length;
 const at = (d: number) => { const r = (d - 90) * Math.PI / 180; return `${(200 * Math.cos(r)).toFixed(1)} ${(200 * Math.sin(r)).toFixed(1)}` };
-const colour = (i: number) => i === names.length - 1 && i % 4 === 0 ? tint[1] : tint[i % 4]; // the last slice never matches the first
+const colour = (i: number) => i === names.length - 1 && i % 4 === 0 ? 1 : i % 4; // the last slice never matches the first
+const stops = [['top', 'Hello'], ['names', 'Names'], ['photos', 'Photos'], ['instagram', 'Instagram'], ['facts', 'Campfire facts'], ['tv', 'TV bark patrol'], ['friends', 'Severus and our book'], ['night', 'Goodnight']];
 const report = [
   ['Snow days', 'A+', 'Asked for more snow.'], ['Dog park', 'A+', 'Laps nobody asked for.'], ['Road trips', 'A', 'Looks out of every window at once.'], ['Camping', 'A', 'Tests every chair.'],
   ['Sitting for photos', 'A', `${photos.length} on this page alone.`], ['Ignoring dogs on TV', 'F', 'Has not tried.'],
@@ -59,11 +60,11 @@ const stars = Array.from({ length: 42 }, (_, i) => [(i * 137.5) % 1200, (i * 61.
 <a class="skip" href="#names">Skip to the names</a>
 <main>
 <section class="hero" id="top">
-  <svg class="scene" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="560" cy="352" r="92" fill="#fff1c9"/><path d="M-2400 380l300-50 400 20 400-50 400 52 340-34 300 38 260 2 130-34 110 22 100-30 130 64z" fill="#d9736a"/><path d="M760 380l170-120 110 66 160-96 160 100 200-68 240 78 300-50 400 60 400-40 700 70z" fill="#e58a66"/><path d="M-2400 376h6000v150h-6000z" fill="#1d6a72"/><path class="glint" d="M430 392h260M470 412h180M500 434h120M526 456h70" stroke="#ffdcab" stroke-width="7" stroke-linecap="round"/><path d="M-2400 470Q-300 555 0 492q220-46 520-14t680-18Q1500 420 3600 490V660H-2400z" fill="#ffdcab"/><path d="M-2400 540Q-400 625 0 560q320-52 640-8t560-22Q1350 489 3600 560V660H-2400z" fill="#f8c583"/></svg>
+  <svg class="scene" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="560" cy="352" r="92" fill="#fff1c9"/><path d="M-2400 380l300-50 400 20 400-50 400 52 340-34 300 38 260 2 130-34 110 22 100-30 130 64z" class="hill1"/><path d="M760 380l170-120 110 66 160-96 160 100 200-68 240 78 300-50 400 60 400-40 700 70z" class="hill2"/><path d="M-2400 376h6000v150h-6000z" class="water"/><path class="glint" d="M430 392h260M470 412h180M500 434h120M526 456h70" stroke="#ffdcab" stroke-width="7" stroke-linecap="round"/><path d="M-2400 470Q-300 555 0 492q220-46 520-14t680-18Q1500 420 3600 490V660H-2400z" fill="#ffdcab"/><path d="M-2400 540Q-400 625 0 560q320-52 640-8t560-22Q1350 489 3600 560V660H-2400z" fill="#f8c583"/></svg>
   <div class="in">
     <div class="say"><h1>Hi, I’m Jimmy</h1><p>I answer to {names.length} names, and to every dog on TV.</p><p>I run the dog park. In snow, I run faster.</p><p id="extra">Your couch is my couch.</p><p id="boops" class="js" role="status">Boop my nose. Go on.</p></div>
     <div class="dog"><picture><source type="image/avif" srcset={hero.srcSet.attribute} sizes="(max-width: 700px) 74vw, 400px"><img src={heroOld.src} width={heroOld.attributes.width} height={heroOld.attributes.height} alt="Jimmy, a fluffy white goldendoodle, tilting his head and smiling" fetchpriority="high"></picture>
-      <svg class="hat" id="hat" viewBox="0 0 100 130" aria-hidden="true" hidden><path d="M50 12 88 108Q50 126 12 108z" fill="#1d6a72"/><path d="M36 48q16 8 30 3M25 76q26 12 51 3" fill="none" stroke="#ffdcab" stroke-width="8"/><g fill="#f4f1ee"><circle cx="12" cy="110" r="8"/><circle cx="23" cy="115" r="9"/><circle cx="35" cy="118" r="9"/><circle cx="48" cy="120" r="10"/><circle cx="61" cy="119" r="9"/><circle cx="73" cy="116" r="9"/><circle cx="84" cy="112" r="8"/><circle cx="90" cy="108" r="6"/></g><circle cx="50" cy="13" r="12" fill="#fff1dc"/></svg>
+      <svg class="hat" id="hat" viewBox="0 0 100 130" aria-hidden="true" hidden><path d="M50 12 88 108Q50 126 12 108z" class="felt"/><path d="M36 48q16 8 30 3M25 76q26 12 51 3" fill="none" stroke="#ffdcab" stroke-width="8"/><g fill="#f4f1ee"><circle cx="12" cy="110" r="8"/><circle cx="23" cy="115" r="9"/><circle cx="35" cy="118" r="9"/><circle cx="48" cy="120" r="10"/><circle cx="61" cy="119" r="9"/><circle cx="73" cy="116" r="9"/><circle cx="84" cy="112" r="8"/><circle cx="90" cy="108" r="6"/></g><circle cx="50" cy="13" r="12" fill="#fff1dc"/></svg>
       <button id="boop" class="js" type="button" aria-label="Boop Jimmy’s nose"></button></div>
   </div>
   <button id="ball" class="js" type="button" aria-label="Throw the ball"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#d8e35a"/><path d="M5 14q18 10 38 0M5 34q18-10 38 0" fill="none" stroke="#fff" stroke-width="4"/></svg></button>
@@ -74,7 +75,7 @@ const stars = Array.from({ length: 42 }, (_, i) => [(i * 137.5) % 1200, (i * 61.
   <div><h2>The many names of Jimmy</h2>
     <div class="js"><p id="who" aria-live="polite">{names[0].name}</p><p id="why"></p><button class="go" id="spin" type="button">Spin the wheel</button></div>
   </div>
-  <div class="wheel"><svg viewBox="-210 -224 420 434" role="group" aria-label="A wheel with Jimmy’s names. Pick one."><g id="disc">{names.map((n, i) => <g data-i={i} role="button" tabindex="0" aria-label={n.name}><path d={`M0 0L${at(i * slice - slice / 2)}A200 200 0 0 1 ${at(i * slice + slice / 2)}z`} fill={colour(i)} stroke="#1d6a72" stroke-width="3"/><text transform={`rotate(${i * slice - 90}) translate(180 6)`} text-anchor="end" fill={colour(i) === '#733152' ? '#fff' : '#43203a'}>{n.name}</text></g>)}</g><circle r="30" fill="#fff"/><g transform="translate(-19 -21) scale(.38)" fill="#43203a"><path d={paw}/>{toes.map(([x, y, rx, ry, a]) => <ellipse cx={x} cy={y} rx={rx} ry={ry} transform={`rotate(${a} ${x} ${y})`}/>)}</g><path d="M-16-222h32L0-186z" fill="#fff"/></svg></div>
+  <div class="wheel"><svg viewBox="-210 -224 420 434" role="group" aria-label="A wheel with Jimmy’s names. Pick one."><g id="disc">{names.map((n, i) => <g data-i={i} role="button" tabindex="0" aria-label={n.name}><path d={`M0 0L${at(i * slice - slice / 2)}A200 200 0 0 1 ${at(i * slice + slice / 2)}z`} class={`s${colour(i)}`}/><text transform={`rotate(${i * slice - 90}) translate(180 6)`} text-anchor="end" fill={colour(i) === 2 ? '#fff' : '#43203a'}>{n.name}</text></g>)}</g><circle r="30" fill="#fff"/><g transform="translate(-19 -21) scale(.38)" fill="#43203a"><path d={paw}/>{toes.map(([x, y, rx, ry, a]) => <ellipse cx={x} cy={y} rx={rx} ry={ry} transform={`rotate(${a} ${x} ${y})`}/>)}</g><path class="tip" d="M-16-222h32L0-186z"/></svg></div>
 </div></section>
 
 <section class="pics" id="photos"><div class="in">
@@ -85,7 +86,7 @@ const stars = Array.from({ length: 42 }, (_, i) => [(i * 137.5) % 1200, (i * 61.
   <div class="in js"><div class="pair" id="arrows"><button type="button" id="back" aria-label="Earlier photos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M10.500 6.500 5 12l5.500 5.500"/></svg></button><button type="button" id="on" aria-label="More photos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13.500 6.500 19 12l-5.500 5.500"/></svg></button></div></div>
 </section>
 
-<section class="follow"><div class="in"><h2>I’m on Instagram. My thumbs are paws, so I have help.</h2><a class="handle" href={insta} rel="noopener">@jimmy__doodle</a></div></section>
+<section class="follow" id="instagram"><div class="in"><h2>I’m on Instagram. My thumbs are paws, so I have help.</h2><a class="handle" href={insta} rel="noopener">@jimmy__doodle</a></div></section>
 
 <section class="fire" id="facts"><div class="in">
   <div class="age"><div><h2>Campfire facts</h2><p class="lead">I am <b id="age">almost 5 years</b> old.</p><p>Born January 11, 2022. I accept presents all year.</p></div>
@@ -104,18 +105,19 @@ const stars = Array.from({ length: 42 }, (_, i) => [(i * 137.5) % 1200, (i * 61.
       <div class="me"><Fragment set:html={watcher}/><i class="woof">WOOF</i><i class="woof">WOOF</i><i class="woof">BORK</i></div></div>
     <div class="meter" aria-hidden="true"><i id="level"></i></div><p id="bark" role="status">Bark level: resting.</p></div>
 
-  <div class="sev"><picture><source type="image/avif" srcset={sev.srcSet.attribute} sizes="(max-width: 700px) 60vw, 280px"><img src={sevOld.src} width={sevOld.attributes.width} height={sevOld.attributes.height} alt={severus.alt} loading="lazy" decoding="async"></picture><div><h3>This is Severus</h3><p>He’s my buddy. He is the golden one. The trophy is still mine.</p></div></div>
+  <div class="sev" id="friends"><picture><source type="image/avif" srcset={sev.srcSet.attribute} sizes="(max-width: 700px) 60vw, 280px"><img src={sevOld.src} width={sevOld.attributes.width} height={sevOld.attributes.height} alt={severus.alt} loading="lazy" decoding="async"></picture><div><h3>This is Severus</h3><p>He’s my buddy. He is the golden one. The trophy is still mine.</p></div></div>
 
   <div class="story"><a class="book" href={amazon} rel="noopener" tabindex="-1" aria-hidden="true"><img src={cover.src} width="676" height="522" alt="" loading="lazy" decoding="async"></a><div><h3>Severus and I are in a book</h3><p><i>Tails of Friendship &amp; Fur-ever Fun</i> is a comic-style story about the two of us: squirrel chases, big mountains and matching outfits.</p><p>One of my humans wrote it. I supervised from the couch.</p><a class="btn" href={amazon} rel="noopener">See our book on Amazon</a></div></div>
 </div></section>
 
-<section class="night"><svg class="sky" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#fff1dc">{stars.map(([x, y, r]) => <circle cx={x.toFixed(0)} cy={y.toFixed(0)} r={r}/>)}</g></svg>
+<section class="night" id="night"><svg class="sky" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#fff1dc">{stars.map(([x, y, r]) => <circle cx={x.toFixed(0)} cy={y.toFixed(0)} r={r}/>)}</g></svg>
   <button id="moon" class="js" type="button" aria-label="Howl at the moon"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M58 8a44 44 0 1 0 36 60 36 36 0 0 1-36-60z" fill="#ffdcab"/></svg></button><p id="howl" role="status"></p>
   <div class="in"><h2>Goodnight</h2><p>Come back tomorrow. I’ll be here, or asleep on something of yours.</p>
   <picture><source type="image/avif" srcset={bed.srcSet.attribute} sizes="(max-width: 700px) 92vw, 620px"><img src={bedOld.src} width={bedOld.attributes.width} height={bedOld.attributes.height} alt="Jimmy peeking over a blanket in the dark, nearly asleep" loading="lazy" decoding="async"></picture>
   <a class="up" href="#top" aria-label="Back to the top"><svg viewBox="0 0 100 100" aria-hidden="true"><path d={paw}/>{toes.map(([x, y, rx, ry, a]) => <ellipse cx={x} cy={y} rx={rx} ry={ry} transform={`rotate(${a} ${x} ${y})`}/>)}</svg></a></div>
 </section>
 </main>
+<nav class="dots js" id="dots" aria-label="Parts of this page">{stops.map(([id, n], i) => <a href={`#${id}`} aria-label={n} title={n} aria-current={i ? undefined : 'true'}></a>)}</nav>
 <dialog id="big" aria-label="Photo of Jimmy"><img alt=""><p id="line"></p><div class="ctl"><button type="button" id="prev">Back</button><span id="where"></span><button type="button" id="next">Next</button><button type="button" id="close">Close</button></div></dialog>
 <script>import '../scripts/site.js';</script>
 </body>

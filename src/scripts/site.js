@@ -125,14 +125,24 @@ document.addEventListener('pointermove', e => { if (paws && e.buttons === 1) wal
 document.addEventListener('touchmove', e => { if (e.touches.length === 1 && !skip(e)) walk(e.touches[0].pageX, e.touches[0].pageY) }, { passive: true });
 ['pointerup', 'touchend', 'touchcancel'].forEach(n => document.addEventListener(n, () => { trail = null; paws = false; document.body.classList.remove('drag') }));
 
+/* The dots on the right: fill the one for the part in the middle of the screen */
+const dots = $$('#dots a'), spots = dots.map(a => $(a.hash));
+const where = () => {
+  const mid = innerHeight / 2, end = scrollY + innerHeight >= document.documentElement.scrollHeight - 4;
+  const at = end ? spots.length - 1 : Math.max(0, spots.findLastIndex(p => p.getBoundingClientRect().top <= mid));
+  dots.forEach((a, i) => i === at ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+  $('#dots').style.color = getComputedStyle(spots[at]).color; // same colour as the words there
+};
+['scroll', 'resize'].forEach(n => addEventListener(n, where, { passive: true })); where();
+
 /* The tab misses you too */
 const title = document.title; document.addEventListener('visibilitychange', () => document.title = document.hidden ? 'Come back! I have a ball' : title);
 
 /* Birthday month: from 15 days before January 11 to 15 days after. Add #birthday to the address to see the day itself. */
-const TINT = ['#1d6a72', '#fff1dc', '#733152', '#ee8a68'];
+const TINT = ['#ee8a68', '#fff1dc', '#733152'];
 const flakes = (cls, count, make) => {
   const c = document.createElement('div'); c.className = 'confetti ' + cls; c.setAttribute('aria-hidden', 'true');
-  for (let i = 0; i < count; i++) { const b = document.createElement('i'); b.style.cssText = `background:${TINT[i % 4]};--x:${Math.round(Math.random() * 160 - 80)}px;` + make(i); c.append(b) }
+  for (let i = 0; i < count; i++) { const b = document.createElement('i'); b.style.cssText = `background:${TINT[i % TINT.length]};--x:${Math.round(Math.random() * 160 - 80)}px;` + make(i); c.append(b) }
   return c;
 };
 // Falls all through birthday month, behind Jimmy and the words. People who asked for less movement get it lying still.
